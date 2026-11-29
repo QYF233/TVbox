@@ -1,5 +1,16 @@
 {
-  "at": "2026-11-29T14:37:28Z",
-  "count": 0,
-  "items": []
+  "at": "2026-11-29T23:23:36Z",
+  "count": 1,
+  "items": [
+    {
+      "id": "pref-001",
+      "name": "王二小",
+      "group": "pref",
+      "url": "https://9280.kstore.vip/newwex.json",
+      "change": "down",
+      "from": "UP",
+      "to": "DOWN",
+      "reason": "HTTP 502"
+    }
+  ]
 }
