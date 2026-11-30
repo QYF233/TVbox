@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-29T23:23:36Z",
+  "at": "2026-11-30T04:35:49Z",
   "count": 1,
   "items": [
     {
@@ -7,10 +7,10 @@
       "name": "王二小",
       "group": "pref",
       "url": "https://9280.kstore.vip/newwex.json",
-      "change": "down",
-      "from": "UP",
-      "to": "DOWN",
-      "reason": "HTTP 502"
+      "change": "up",
+      "from": "DOWN",
+      "to": "UP",
+      "reason": ""
     }
   ]
 }
