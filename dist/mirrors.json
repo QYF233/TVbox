@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:32:58Z",
+  "generated_at": "2026-12-03T13:56:02Z",
   "repo": "QYF233/TVbox",
   "files": {
     "official.json": [
@@ -10,7 +10,7 @@
         "ok": true,
         "status": 200,
         "size": 25958,
-        "ms": 100,
+        "ms": 121,
         "error": ""
       },
       {
@@ -20,7 +20,7 @@
         "ok": true,
         "status": 200,
         "size": 25958,
-        "ms": 454,
+        "ms": 387,
         "error": ""
       },
       {
@@ -30,7 +30,7 @@
         "ok": true,
         "status": 200,
         "size": 25958,
-        "ms": 221,
+        "ms": 146,
         "error": ""
       },
       {
@@ -40,7 +40,7 @@
         "ok": true,
         "status": 200,
         "size": 25958,
-        "ms": 102,
+        "ms": 175,
         "error": ""
       },
       {
@@ -50,7 +50,7 @@
         "ok": false,
         "status": 0,
         "size": 0,
-        "ms": 20245,
+        "ms": 20257,
         "error": "TimeoutError: The read operation timed out"
       }
     ],
@@ -62,7 +62,7 @@
         "ok": true,
         "status": 200,
         "size": 2841,
-        "ms": 104,
+        "ms": 97,
         "error": ""
       },
       {
@@ -72,7 +72,7 @@
         "ok": true,
         "status": 200,
         "size": 2841,
-        "ms": 402,
+        "ms": 456,
         "error": ""
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "status": 200,
         "size": 2841,
-        "ms": 160,
+        "ms": 259,
         "error": ""
       },
       {
@@ -92,7 +92,7 @@
         "ok": true,
         "status": 200,
         "size": 2841,
-        "ms": 157,
+        "ms": 216,
         "error": ""
       },
       {
@@ -102,7 +102,7 @@
         "ok": false,
         "status": 0,
         "size": 0,
-        "ms": 20204,
+        "ms": 20233,
         "error": "TimeoutError: The read operation timed out"
       }
     ],
@@ -113,8 +113,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26089,
-        "ms": 117,
+        "size": 26092,
+        "ms": 90,
         "error": ""
       },
       {
@@ -123,8 +123,8 @@
         "url": "https://fastly.jsdelivr.net/gh/QYF233/TVbox@main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26089,
-        "ms": 359,
+        "size": 26092,
+        "ms": 351,
         "error": ""
       },
       {
@@ -133,8 +133,8 @@
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26089,
-        "ms": 255,
+        "size": 26092,
+        "ms": 171,
         "error": ""
       },
       {
@@ -143,8 +143,8 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26089,
-        "ms": 98,
+        "size": 26092,
+        "ms": 122,
         "error": ""
       },
       {
@@ -154,7 +154,7 @@
         "ok": false,
         "status": 0,
         "size": 0,
-        "ms": 20207,
+        "ms": 20234,
         "error": "TimeoutError: The read operation timed out"
       }
     ]

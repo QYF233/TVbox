@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T09:34:35Z",
+  "generated_at": "2026-12-03T13:57:37Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "王二小",
   "primary_jar_status": "ok",
   "sites": 46,
   "mode": "pure-cms",
-  "netdisk_filtered": 102,
+  "netdisk_filtered": 101,
   "cms_filtered": 366,
   "cms_dead": 0,
   "pool_added": 55,
@@ -24,7 +24,7 @@
       "sites_skipped": 0,
       "jar_status": "ok",
       "jar_md5_match": true,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/11/27/0213f017ffc1b0ffc289883771ca2c5a.jpg"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/03/223fc0ebcc6b8cd467e07d69b35aaf6c.jpg"
     },
     {
       "id": "pref-007",
@@ -60,7 +60,7 @@
       "sites_skipped": 0,
       "jar_status": "ok",
       "jar_md5_match": true,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/11/27/0213f017ffc1b0ffc289883771ca2c5a.jpg"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/03/223fc0ebcc6b8cd467e07d69b35aaf6c.jpg"
     },
     {
       "id": "back-012",
