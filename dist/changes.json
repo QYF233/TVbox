@@ -1,16 +1,5 @@
 {
-  "at": "2026-12-04T09:19:53Z",
-  "count": 1,
-  "items": [
-    {
-      "id": "back-019",
-      "name": "uuccc",
-      "group": "back",
-      "url": "http://xn--5mqx81b535a.com/",
-      "change": "down",
-      "from": "UP",
-      "to": "DOWN",
-      "reason": "ConnectionResetError: [Errno 104] Connection reset by peer"
-    }
-  ]
+  "at": "2026-12-04T19:56:22Z",
+  "count": 0,
+  "items": []
 }
