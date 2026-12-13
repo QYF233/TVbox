@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T12:33:20Z",
+  "at": "2026-12-13T07:06:46Z",
   "count": 1,
   "items": [
     {
@@ -7,10 +7,10 @@
       "name": "金鹰",
       "group": "back",
       "url": "http://550.3vcn.work/wdjyys.json",
-      "change": "down",
-      "from": "UP",
-      "to": "DOWN",
-      "reason": "URLError: <urlopen error [Errno 111] Connection refused>"
+      "change": "up",
+      "from": "DOWN",
+      "to": "UP",
+      "reason": ""
     }
   ]
 }
