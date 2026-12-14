@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-14T02:45:04Z",
+  "generated_at": "2026-12-14T23:37:13Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "王二小",
   "primary_jar_status": "ok",
-  "sites": 52,
+  "sites": 51,
   "mode": "pure-cms",
   "netdisk_filtered": 101,
   "cms_filtered": 365,
   "cms_dead": 0,
-  "pool_added": 63,
-  "pool_unplayable": 55,
+  "pool_added": 62,
+  "pool_unplayable": 54,
   "parses": 29,
   "lives": 11,
   "sources": [
@@ -24,7 +24,7 @@
       "sites_skipped": 0,
       "jar_status": "ok",
       "jar_md5_match": true,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/14/c1f772f2051e812636c91653d30093c2.jpg"
     },
     {
       "id": "pref-007",
@@ -60,7 +60,19 @@
       "sites_skipped": 0,
       "jar_status": "ok",
       "jar_md5_match": true,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/14/c1f772f2051e812636c91653d30093c2.jpg"
+    },
+    {
+      "id": "back-012",
+      "name": "二月红接口",
+      "group": "back",
+      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
+      "primary": false,
+      "sites_added": 1,
+      "sites_skipped": 0,
+      "jar_status": "ok",
+      "jar_md5_match": null,
+      "spider": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
       "id": "back-017",
@@ -85,18 +97,6 @@
       "jar_status": "fail",
       "jar_md5_match": null,
       "spider": "https://qist.wyfc.qzz.io/jar/fan.txt"
-    },
-    {
-      "id": "back-012",
-      "name": "二月红接口",
-      "group": "back",
-      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
-      "primary": false,
-      "sites_added": 1,
-      "sites_skipped": 0,
-      "jar_status": "fail",
-      "jar_md5_match": null,
-      "spider": "http://118.89.172.248:8025/jar/tan2.php"
     }
   ],
   "subscribe": "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json",
