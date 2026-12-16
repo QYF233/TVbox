@@ -1,16 +1,5 @@
 {
-  "at": "2026-12-15T17:09:05Z",
-  "count": 1,
-  "items": [
-    {
-      "id": "pref-004",
-      "name": "肥猫",
-      "group": "pref",
-      "url": "http://肥猫.net/",
-      "change": "up",
-      "from": "DOWN",
-      "to": "UP",
-      "reason": ""
-    }
-  ]
+  "at": "2026-12-16T08:12:47Z",
+  "count": 0,
+  "items": []
 }
