@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:12:48Z",
+  "generated_at": "2026-12-16T20:27:19Z",
   "repo": "QYF233/TVbox",
   "files": {
     "official.json": [
@@ -9,8 +9,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 27223,
-        "ms": 86,
+        "size": 27204,
+        "ms": 122,
         "error": ""
       },
       {
@@ -19,8 +19,8 @@
         "url": "https://fastly.jsdelivr.net/gh/QYF233/TVbox@main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 27223,
-        "ms": 474,
+        "size": 27204,
+        "ms": 528,
         "error": ""
       },
       {
@@ -29,8 +29,8 @@
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 27223,
-        "ms": 216,
+        "size": 27204,
+        "ms": 141,
         "error": ""
       },
       {
@@ -39,19 +39,19 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 27223,
-        "ms": 196,
+        "size": 27204,
+        "ms": 171,
         "error": ""
       },
       {
         "name": "ghproxy-net",
         "label": "ghproxy.net 代理",
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
-        "ok": false,
-        "status": 0,
-        "size": 0,
-        "ms": 20045,
-        "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "ok": true,
+        "status": 200,
+        "size": 27204,
+        "ms": 730,
+        "error": ""
       }
     ],
     "tvbox.json": [
@@ -62,7 +62,7 @@
         "ok": true,
         "status": 200,
         "size": 2912,
-        "ms": 75,
+        "ms": 142,
         "error": ""
       },
       {
@@ -72,7 +72,7 @@
         "ok": true,
         "status": 200,
         "size": 2912,
-        "ms": 376,
+        "ms": 420,
         "error": ""
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "status": 200,
         "size": 2912,
-        "ms": 157,
+        "ms": 454,
         "error": ""
       },
       {
@@ -92,18 +92,18 @@
         "ok": true,
         "status": 200,
         "size": 2912,
-        "ms": 136,
+        "ms": 170,
         "error": ""
       },
       {
         "name": "ghproxy-net",
         "label": "ghproxy.net 代理",
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/tvbox.json",
-        "ok": false,
-        "status": 0,
-        "size": 0,
-        "ms": 20025,
-        "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "ok": true,
+        "status": 200,
+        "size": 2912,
+        "ms": 458,
+        "error": ""
       }
     ],
     "list.json": [
@@ -113,8 +113,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26476,
-        "ms": 89,
+        "size": 26452,
+        "ms": 76,
         "error": ""
       },
       {
@@ -123,8 +123,8 @@
         "url": "https://fastly.jsdelivr.net/gh/QYF233/TVbox@main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26476,
-        "ms": 379,
+        "size": 26452,
+        "ms": 391,
         "error": ""
       },
       {
@@ -133,8 +133,8 @@
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26476,
-        "ms": 157,
+        "size": 26452,
+        "ms": 263,
         "error": ""
       },
       {
@@ -143,19 +143,19 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26476,
-        "ms": 110,
+        "size": 26452,
+        "ms": 214,
         "error": ""
       },
       {
         "name": "ghproxy-net",
         "label": "ghproxy.net 代理",
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
-        "ok": false,
-        "status": 0,
-        "size": 0,
-        "ms": 20009,
-        "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "ok": true,
+        "status": 200,
+        "size": 26452,
+        "ms": 769,
+        "error": ""
       }
     ]
   }
