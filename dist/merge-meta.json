@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-17T12:01:33Z",
+  "generated_at": "2026-12-17T17:32:16Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "王二小",
   "primary_jar_status": "ok",
-  "sites": 54,
+  "sites": 55,
   "mode": "pure-cms",
   "netdisk_filtered": 75,
   "cms_filtered": 294,
   "cms_dead": 0,
-  "pool_added": 66,
-  "pool_unplayable": 58,
+  "pool_added": 67,
+  "pool_unplayable": 53,
   "parses": 29,
   "lives": 11,
   "sources": [
@@ -51,6 +51,18 @@
       "spider": "http://home.jundie.top:81/jar/top98_1.jar"
     },
     {
+      "id": "back-012",
+      "name": "二月红接口",
+      "group": "back",
+      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
+      "primary": false,
+      "sites_added": 1,
+      "sites_skipped": 0,
+      "jar_status": "ok",
+      "jar_md5_match": null,
+      "spider": "http://118.89.172.248:8025/jar/tan2.php"
+    },
+    {
       "id": "back-017",
       "name": "潇洒",
       "group": "back",
@@ -73,18 +85,6 @@
       "jar_status": "fail",
       "jar_md5_match": null,
       "spider": "https://qist.wyfc.qzz.io/jar/fan.txt"
-    },
-    {
-      "id": "back-012",
-      "name": "二月红接口",
-      "group": "back",
-      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
-      "primary": false,
-      "sites_added": 1,
-      "sites_skipped": 0,
-      "jar_status": "fail",
-      "jar_md5_match": null,
-      "spider": "http://118.89.172.248:8025/jar/tan2.php"
     }
   ],
   "subscribe": "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json",
