@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:42:23Z",
+  "generated_at": "2026-12-18T16:58:01Z",
   "repo": "QYF233/TVbox",
   "files": {
     "official.json": [
@@ -9,8 +9,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28352,
-        "ms": 165,
+        "size": 28346,
+        "ms": 173,
         "error": ""
       },
       {
@@ -20,7 +20,7 @@
         "ok": true,
         "status": 200,
         "size": 28352,
-        "ms": 501,
+        "ms": 175,
         "error": ""
       },
       {
@@ -29,8 +29,8 @@
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28352,
-        "ms": 191,
+        "size": 28346,
+        "ms": 381,
         "error": ""
       },
       {
@@ -39,19 +39,19 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28352,
-        "ms": 187,
+        "size": 28346,
+        "ms": 146,
         "error": ""
       },
       {
         "name": "ghproxy-net",
         "label": "ghproxy.net 代理",
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
-        "ok": false,
-        "status": 502,
-        "size": 0,
-        "ms": 16685,
-        "error": "HTTP 502"
+        "ok": true,
+        "status": 200,
+        "size": 28346,
+        "ms": 15843,
+        "error": ""
       }
     ],
     "tvbox.json": [
@@ -61,8 +61,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/tvbox.json",
         "ok": true,
         "status": 200,
-        "size": 2912,
-        "ms": 134,
+        "size": 2833,
+        "ms": 149,
         "error": ""
       },
       {
@@ -72,7 +72,7 @@
         "ok": true,
         "status": 200,
         "size": 2912,
-        "ms": 488,
+        "ms": 174,
         "error": ""
       },
       {
@@ -81,8 +81,8 @@
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/tvbox.json",
         "ok": true,
         "status": 200,
-        "size": 2912,
-        "ms": 81,
+        "size": 2833,
+        "ms": 3244,
         "error": ""
       },
       {
@@ -91,19 +91,19 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/tvbox.json",
         "ok": true,
         "status": 200,
-        "size": 2912,
-        "ms": 179,
+        "size": 2833,
+        "ms": 237,
         "error": ""
       },
       {
         "name": "ghproxy-net",
         "label": "ghproxy.net 代理",
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/tvbox.json",
-        "ok": false,
-        "status": 502,
-        "size": 0,
-        "ms": 374,
-        "error": "HTTP 502"
+        "ok": true,
+        "status": 200,
+        "size": 2833,
+        "ms": 20343,
+        "error": ""
       }
     ],
     "list.json": [
@@ -113,8 +113,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26474,
-        "ms": 144,
+        "size": 26395,
+        "ms": 154,
         "error": ""
       },
       {
@@ -123,8 +123,8 @@
         "url": "https://fastly.jsdelivr.net/gh/QYF233/TVbox@main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26462,
-        "ms": 266,
+        "size": 26395,
+        "ms": 1836,
         "error": ""
       },
       {
@@ -133,8 +133,8 @@
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26415,
-        "ms": 92,
+        "size": 26395,
+        "ms": 591,
         "error": ""
       },
       {
@@ -143,19 +143,19 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26474,
-        "ms": 222,
+        "size": 26395,
+        "ms": 215,
         "error": ""
       },
       {
         "name": "ghproxy-net",
         "label": "ghproxy.net 代理",
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
-        "ok": true,
-        "status": 200,
-        "size": 26474,
-        "ms": 1721,
-        "error": ""
+        "ok": false,
+        "status": 0,
+        "size": 0,
+        "ms": 20366,
+        "error": "TimeoutError: The read operation timed out"
       }
     ]
   }
