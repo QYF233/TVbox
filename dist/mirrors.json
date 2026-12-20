@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:15:52Z",
+  "generated_at": "2026-12-20T16:25:03Z",
   "repo": "QYF233/TVbox",
   "files": {
     "official.json": [
@@ -9,8 +9,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28086,
-        "ms": 166,
+        "size": 28080,
+        "ms": 102,
         "error": ""
       },
       {
@@ -20,7 +20,7 @@
         "ok": true,
         "status": 200,
         "size": 28086,
-        "ms": 665,
+        "ms": 137,
         "error": ""
       },
       {
@@ -29,8 +29,8 @@
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28086,
-        "ms": 251,
+        "size": 28080,
+        "ms": 340,
         "error": ""
       },
       {
@@ -39,8 +39,8 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28086,
-        "ms": 188,
+        "size": 28080,
+        "ms": 190,
         "error": ""
       },
       {
@@ -49,8 +49,8 @@
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28086,
-        "ms": 13068,
+        "size": 28080,
+        "ms": 4061,
         "error": ""
       }
     ],
@@ -61,8 +61,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/tvbox.json",
         "ok": true,
         "status": 200,
-        "size": 2833,
-        "ms": 147,
+        "size": 2912,
+        "ms": 93,
         "error": ""
       },
       {
@@ -72,7 +72,7 @@
         "ok": true,
         "status": 200,
         "size": 2833,
-        "ms": 393,
+        "ms": 128,
         "error": ""
       },
       {
@@ -81,8 +81,8 @@
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/tvbox.json",
         "ok": true,
         "status": 200,
-        "size": 2833,
-        "ms": 387,
+        "size": 2912,
+        "ms": 359,
         "error": ""
       },
       {
@@ -91,8 +91,8 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/tvbox.json",
         "ok": true,
         "status": 200,
-        "size": 2833,
-        "ms": 239,
+        "size": 2912,
+        "ms": 176,
         "error": ""
       },
       {
@@ -101,8 +101,8 @@
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/tvbox.json",
         "ok": true,
         "status": 200,
-        "size": 2833,
-        "ms": 13110,
+        "size": 2912,
+        "ms": 4210,
         "error": ""
       }
     ],
@@ -113,8 +113,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26447,
-        "ms": 129,
+        "size": 26358,
+        "ms": 95,
         "error": ""
       },
       {
@@ -123,8 +123,8 @@
         "url": "https://fastly.jsdelivr.net/gh/QYF233/TVbox@main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26325,
-        "ms": 343,
+        "size": 26358,
+        "ms": 362,
         "error": ""
       },
       {
@@ -133,8 +133,8 @@
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26447,
-        "ms": 535,
+        "size": 26358,
+        "ms": 459,
         "error": ""
       },
       {
@@ -143,8 +143,8 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26447,
-        "ms": 187,
+        "size": 26358,
+        "ms": 196,
         "error": ""
       },
       {
@@ -153,8 +153,8 @@
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26447,
-        "ms": 11352,
+        "size": 26358,
+        "ms": 4688,
         "error": ""
       }
     ]
