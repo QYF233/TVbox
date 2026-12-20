@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:38:27Z",
+  "generated_at": "2026-12-20T02:30:14Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "王二小",
@@ -10,7 +10,7 @@
   "cms_filtered": 293,
   "cms_dead": 0,
   "pool_added": 66,
-  "pool_unplayable": 42,
+  "pool_unplayable": 57,
   "parses": 29,
   "lives": 12,
   "sources": [
