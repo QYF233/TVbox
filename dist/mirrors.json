@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:37:47Z",
+  "generated_at": "2026-12-21T23:51:15Z",
   "repo": "QYF233/TVbox",
   "files": {
     "official.json": [
@@ -9,8 +9,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28080,
-        "ms": 96,
+        "size": 28051,
+        "ms": 219,
         "error": ""
       },
       {
@@ -19,8 +19,8 @@
         "url": "https://fastly.jsdelivr.net/gh/QYF233/TVbox@main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28083,
-        "ms": 122,
+        "size": 28051,
+        "ms": 449,
         "error": ""
       },
       {
@@ -29,8 +29,8 @@
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28083,
-        "ms": 111,
+        "size": 28051,
+        "ms": 275,
         "error": ""
       },
       {
@@ -39,19 +39,19 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28080,
-        "ms": 150,
+        "size": 28051,
+        "ms": 297,
         "error": ""
       },
       {
         "name": "ghproxy-net",
         "label": "ghproxy.net 代理",
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
-        "ok": false,
-        "status": 500,
-        "size": 0,
-        "ms": 349,
-        "error": "HTTP 500"
+        "ok": true,
+        "status": 200,
+        "size": 28051,
+        "ms": 985,
+        "error": ""
       }
     ],
     "tvbox.json": [
@@ -62,7 +62,7 @@
         "ok": true,
         "status": 200,
         "size": 2912,
-        "ms": 99,
+        "ms": 145,
         "error": ""
       },
       {
@@ -72,7 +72,7 @@
         "ok": true,
         "status": 200,
         "size": 2912,
-        "ms": 15,
+        "ms": 488,
         "error": ""
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "status": 200,
         "size": 2912,
-        "ms": 100,
+        "ms": 270,
         "error": ""
       },
       {
@@ -92,18 +92,18 @@
         "ok": true,
         "status": 200,
         "size": 2912,
-        "ms": 221,
+        "ms": 219,
         "error": ""
       },
       {
         "name": "ghproxy-net",
         "label": "ghproxy.net 代理",
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/tvbox.json",
-        "ok": false,
-        "status": 500,
-        "size": 0,
-        "ms": 307,
-        "error": "HTTP 500"
+        "ok": true,
+        "status": 200,
+        "size": 2912,
+        "ms": 1697,
+        "error": ""
       }
     ],
     "list.json": [
@@ -113,8 +113,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26362,
-        "ms": 128,
+        "size": 26359,
+        "ms": 218,
         "error": ""
       },
       {
@@ -124,7 +124,7 @@
         "ok": true,
         "status": 200,
         "size": 26362,
-        "ms": 332,
+        "ms": 203,
         "error": ""
       },
       {
@@ -133,8 +133,8 @@
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26362,
-        "ms": 202,
+        "size": 26359,
+        "ms": 586,
         "error": ""
       },
       {
@@ -143,19 +143,19 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26362,
-        "ms": 125,
+        "size": 26359,
+        "ms": 239,
         "error": ""
       },
       {
         "name": "ghproxy-net",
         "label": "ghproxy.net 代理",
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
-        "ok": false,
-        "status": 502,
-        "size": 0,
-        "ms": 1021,
-        "error": "HTTP 502"
+        "ok": true,
+        "status": 200,
+        "size": 26359,
+        "ms": 861,
+        "error": ""
       }
     ]
   }
