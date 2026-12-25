@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:14:45Z",
+  "generated_at": "2026-12-25T03:31:31Z",
   "repo": "QYF233/TVbox",
   "files": {
     "official.json": [
@@ -9,8 +9,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 23564,
-        "ms": 169,
+        "size": 23754,
+        "ms": 124,
         "error": ""
       },
       {
@@ -19,8 +19,8 @@
         "url": "https://fastly.jsdelivr.net/gh/QYF233/TVbox@main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28095,
-        "ms": 169,
+        "size": 23754,
+        "ms": 510,
         "error": ""
       },
       {
@@ -30,7 +30,7 @@
         "ok": true,
         "status": 200,
         "size": 23564,
-        "ms": 423,
+        "ms": 50,
         "error": ""
       },
       {
@@ -39,8 +39,8 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 23564,
-        "ms": 164,
+        "size": 23754,
+        "ms": 158,
         "error": ""
       },
       {
@@ -49,8 +49,8 @@
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 23564,
-        "ms": 626,
+        "size": 23754,
+        "ms": 601,
         "error": ""
       }
     ],
@@ -62,7 +62,7 @@
         "ok": true,
         "status": 200,
         "size": 2823,
-        "ms": 88,
+        "ms": 92,
         "error": ""
       },
       {
@@ -72,7 +72,7 @@
         "ok": true,
         "status": 200,
         "size": 2823,
-        "ms": 509,
+        "ms": 197,
         "error": ""
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "status": 200,
         "size": 2823,
-        "ms": 342,
+        "ms": 40,
         "error": ""
       },
       {
@@ -92,7 +92,7 @@
         "ok": true,
         "status": 200,
         "size": 2823,
-        "ms": 113,
+        "ms": 135,
         "error": ""
       },
       {
@@ -102,7 +102,7 @@
         "ok": true,
         "status": 200,
         "size": 2823,
-        "ms": 660,
+        "ms": 448,
         "error": ""
       }
     ],
@@ -114,7 +114,7 @@
         "ok": true,
         "status": 200,
         "size": 26244,
-        "ms": 120,
+        "ms": 90,
         "error": ""
       },
       {
@@ -124,7 +124,7 @@
         "ok": true,
         "status": 200,
         "size": 26244,
-        "ms": 373,
+        "ms": 120,
         "error": ""
       },
       {
@@ -134,7 +134,7 @@
         "ok": true,
         "status": 200,
         "size": 26244,
-        "ms": 485,
+        "ms": 68,
         "error": ""
       },
       {
@@ -144,7 +144,7 @@
         "ok": true,
         "status": 200,
         "size": 26244,
-        "ms": 204,
+        "ms": 137,
         "error": ""
       },
       {
@@ -154,7 +154,7 @@
         "ok": true,
         "status": 200,
         "size": 26244,
-        "ms": 531,
+        "ms": 561,
         "error": ""
       }
     ]
