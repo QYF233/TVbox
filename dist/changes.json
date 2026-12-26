@@ -1,5 +1,16 @@
 {
-  "at": "2026-12-26T03:29:41Z",
-  "count": 0,
-  "items": []
+  "at": "2026-12-26T12:01:02Z",
+  "count": 1,
+  "items": [
+    {
+      "id": "pref-006",
+      "name": "俊哥",
+      "group": "pref",
+      "url": "http://home.jundie.top:81/top98.json",
+      "change": "up",
+      "from": "DOWN",
+      "to": "UP",
+      "reason": ""
+    }
+  ]
 }
