@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:37:39Z",
+  "generated_at": "2026-12-28T03:32:36Z",
   "repo": "QYF233/TVbox",
   "files": {
     "official.json": [
@@ -9,8 +9,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28017,
-        "ms": 214,
+        "size": 24375,
+        "ms": 197,
         "error": ""
       },
       {
@@ -19,19 +19,19 @@
         "url": "https://fastly.jsdelivr.net/gh/QYF233/TVbox@main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28242,
-        "ms": 45,
+        "size": 24375,
+        "ms": 396,
         "error": ""
       },
       {
         "name": "jsdelivr",
         "label": "jsDelivr（国内常被墙）",
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/official.json",
-        "ok": false,
-        "status": 403,
-        "size": 0,
-        "ms": 27,
-        "error": "HTTP 403"
+        "ok": true,
+        "status": 200,
+        "size": 24375,
+        "ms": 299,
+        "error": ""
       },
       {
         "name": "gh-proxy",
@@ -39,8 +39,8 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28017,
-        "ms": 117,
+        "size": 24375,
+        "ms": 213,
         "error": ""
       },
       {
@@ -49,8 +49,8 @@
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/official.json",
         "ok": true,
         "status": 200,
-        "size": 28017,
-        "ms": 812,
+        "size": 24375,
+        "ms": 846,
         "error": ""
       }
     ],
@@ -61,8 +61,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/tvbox.json",
         "ok": true,
         "status": 200,
-        "size": 2912,
-        "ms": 142,
+        "size": 2799,
+        "ms": 151,
         "error": ""
       },
       {
@@ -71,19 +71,19 @@
         "url": "https://fastly.jsdelivr.net/gh/QYF233/TVbox@main/dist/tvbox.json",
         "ok": true,
         "status": 200,
-        "size": 2912,
-        "ms": 31,
+        "size": 2799,
+        "ms": 559,
         "error": ""
       },
       {
         "name": "jsdelivr",
         "label": "jsDelivr（国内常被墙）",
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/tvbox.json",
-        "ok": false,
-        "status": 403,
-        "size": 0,
-        "ms": 29,
-        "error": "HTTP 403"
+        "ok": true,
+        "status": 200,
+        "size": 2799,
+        "ms": 625,
+        "error": ""
       },
       {
         "name": "gh-proxy",
@@ -91,8 +91,8 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/tvbox.json",
         "ok": true,
         "status": 200,
-        "size": 2912,
-        "ms": 423,
+        "size": 2799,
+        "ms": 218,
         "error": ""
       },
       {
@@ -101,8 +101,8 @@
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/tvbox.json",
         "ok": true,
         "status": 200,
-        "size": 2912,
-        "ms": 601,
+        "size": 2799,
+        "ms": 765,
         "error": ""
       }
     ],
@@ -113,8 +113,8 @@
         "url": "https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26334,
-        "ms": 187,
+        "size": 26261,
+        "ms": 159,
         "error": ""
       },
       {
@@ -124,18 +124,18 @@
         "ok": true,
         "status": 200,
         "size": 26334,
-        "ms": 499,
+        "ms": 232,
         "error": ""
       },
       {
         "name": "jsdelivr",
         "label": "jsDelivr（国内常被墙）",
         "url": "https://cdn.jsdelivr.net/gh/QYF233/TVbox@main/dist/list.json",
-        "ok": false,
-        "status": 403,
-        "size": 0,
-        "ms": 25,
-        "error": "HTTP 403"
+        "ok": true,
+        "status": 200,
+        "size": 26261,
+        "ms": 565,
+        "error": ""
       },
       {
         "name": "gh-proxy",
@@ -143,8 +143,8 @@
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26334,
-        "ms": 201,
+        "size": 26261,
+        "ms": 162,
         "error": ""
       },
       {
@@ -153,8 +153,8 @@
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/QYF233/TVbox/main/dist/list.json",
         "ok": true,
         "status": 200,
-        "size": 26334,
-        "ms": 803,
+        "size": 26261,
+        "ms": 1666,
         "error": ""
       }
     ]
