@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T14:03:00Z",
+  "generated_at": "2026-12-29T22:55:57Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
-  "primary": "王二小",
+  "primary": "小盒子",
   "primary_jar_status": "ok",
   "sites": 54,
   "mode": "pure-cms",
@@ -15,28 +15,28 @@
   "lives": 12,
   "sources": [
     {
+      "id": "pref-007",
+      "name": "小盒子",
+      "group": "pref",
+      "url": "http://xhztv.top/xhz",
+      "primary": true,
+      "sites_added": 0,
+      "sites_skipped": 0,
+      "jar_status": "ok",
+      "jar_md5_match": null,
+      "spider": "http://150.158.52.248/tgyg/spider.jar"
+    },
+    {
       "id": "pref-001",
       "name": "王二小",
       "group": "pref",
       "url": "https://9280.kstore.vip/newwex.json",
-      "primary": true,
+      "primary": false,
       "sites_added": 0,
       "sites_skipped": 0,
       "jar_status": "ok",
       "jar_md5_match": true,
       "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg"
-    },
-    {
-      "id": "pref-007",
-      "name": "小盒子",
-      "group": "pref",
-      "url": "http://xhztv.top/xhz",
-      "primary": false,
-      "sites_added": 0,
-      "sites_skipped": 0,
-      "jar_status": "fail",
-      "jar_md5_match": null,
-      "spider": "http://150.158.52.248/tgyg/spider.jar"
     },
     {
       "id": "pref-006",
@@ -49,18 +49,6 @@
       "jar_status": "fail",
       "jar_md5_match": null,
       "spider": "http://home.jundie.top:81/jar/top98_1.jar"
-    },
-    {
-      "id": "back-012",
-      "name": "二月红接口",
-      "group": "back",
-      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
-      "primary": false,
-      "sites_added": 1,
-      "sites_skipped": 0,
-      "jar_status": "ok",
-      "jar_md5_match": null,
-      "spider": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
       "id": "back-017",
@@ -85,6 +73,18 @@
       "jar_status": "fail",
       "jar_md5_match": null,
       "spider": "https://qist.wyfc.qzz.io/jar/fan.txt"
+    },
+    {
+      "id": "back-012",
+      "name": "二月红接口",
+      "group": "back",
+      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
+      "primary": false,
+      "sites_added": 1,
+      "sites_skipped": 0,
+      "jar_status": "fail",
+      "jar_md5_match": null,
+      "spider": "http://118.89.172.248:8025/jar/tan2.php"
     }
   ],
   "subscribe": "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json",
